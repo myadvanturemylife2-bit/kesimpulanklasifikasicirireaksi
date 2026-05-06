@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kesimpulan Reaksi Kimia</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 40px; background-color: #f4f7f6; color: #333; }
+        .container { max-width: 700px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h2 { color: #2c3e50; text-align: center; margin-bottom: 25px; }
+        .instruction { background-color: #e8f4fd; padding: 15px; border-left: 5px solid #3498db; margin-bottom: 20px; line-height: 1.6; }
+        
+        .form-group { margin-bottom: 20px; }
+        label { display: block; font-weight: bold; margin-bottom: 8px; }
+        input[type="text"], textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; font-size: 16px; }
+        textarea { height: 150px; resize: vertical; }
+        
+        .btn-submit { width: 100%; padding: 15px; background-color: #3498db; color: white; border: none; border-radius: 8px; font-size: 18px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        .btn-submit:hover { background-color: #2980b9; }
+        .footer { margin-top: 20px; text-align: center; font-size: 0.9em; color: #7f8c8d; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>📝 Lembar Kesimpulan Siswa</h2>
+
+    <div class="instruction">
+        Berdasarkan kegiatan klasifikasi yang telah dilakukan, apa yang dapat kalian simpulkan dari ciri-ciri terjadinya reaksi kimia? Silakan isi jawaban kalian pada formulir di bawah ini!
+    </div>
+
+    <!-- Integrasi Formspree -->
+    <form action="https://formspree.io/f/xkoybywl" method="POST">
+        
+        <div class="form-group">
+            <label for="name">Nama Lengkap:</label>
+            <input type="text" id="name" name="Nama Siswa" placeholder="Masukkan nama lengkap Anda" required>
+        </div>
+
+        <div class="form-group">
+            <label for="class">Kelas:</label>
+            <input type="text" id="class" name="Kelas" placeholder="Contoh: X-IPA 1" required>
+        </div>
+
+        <div class="form-group">
+            <label for="conclusion">Jawaban/Kesimpulan Anda:</label>
+            <textarea id="conclusion" name="Kesimpulan Siswa" placeholder="Tuliskan kesimpulan kalian di sini mengenai ciri-ciri reaksi kimia (perubahan warna, gas, endapan, atau energi)..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Kirim Kesimpulan</button>
+    </form>
+
+    <div class="footer">
+        Jawaban akan langsung terkirim ke sistem guru. Terima kasih!
+    </div>
+</div>
+
+</body>
+</html>
